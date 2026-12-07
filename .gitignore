@@ -1,0 +1,6 @@
+# 运行 selftest.py 生成的可再生成产物
+demo/
+__pycache__/
+*.pyc
+*.docx
+*.pdf
